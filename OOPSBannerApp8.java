@@ -1,6 +1,6 @@
 
 
-public class OOPSBannerApp7 {
+public class OOPSBannerApp8 {
 
     /**
      * CharacterPatternMap - Inner class for storing character-to-pattern mappings
@@ -10,9 +10,9 @@ public class OOPSBannerApp7 {
      */
     static class CharacterPatternMap {
         /** The character being represented */
-        Character character;
+        private Character character;
         /** The ASCII art pattern lines for the character */
-        String[] pattern;
+        private String[] pattern;
 
         /**
          * Constructs a CharacterPatternMap with a character and its pattern
